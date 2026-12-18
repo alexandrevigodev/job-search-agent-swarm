@@ -5,3 +5,7 @@ data/jobs-inbox.md
 data/tracker-updates.md
 generated/
 .env
+
+# ...but the fictional templates under examples/ are documentation and stay tracked
+!examples/profile/
+!examples/profile/**

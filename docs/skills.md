@@ -16,7 +16,9 @@ Agents own **tools and isolation**. Skills own **the how**: the rules and proced
 
 A skill nobody reads is decoration. The swarm enforces it in four layers:
 
-1. The agent declares its skills in the frontmatter (`skills:`).
+1. The agent declares its skills at the end of its own definition, in the `## Skills` section
+   (Claude Code exposes every skill in `.claude/skills/` to every subagent; the section is what
+   makes the declaration explicit and checkable by `scripts/validate.py`).
 2. The agent's prompt starts with a mandatory **step 0**: read each skill completely, including its annex, before doing anything.
 3. The orchestrator repeats that instruction in every delegation prompt and requires the agent's report to confirm it applied them.
 4. The governance skill states the principle, and live read-only tests verify it: ask an agent about a rule that exists only in the annex and check it answers correctly.

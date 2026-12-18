@@ -102,9 +102,11 @@ Full table with inputs, tools and principles: [docs/agents.md](docs/agents.md).
 ```
 agents/            Subagent definitions (copy to .claude/agents/)
 skills/            job-hunt + six reusable skills (copy to .claude/skills/)
+scripts/           validate.py — checks the invariants this repo documents (run it in CI)
 docs/              Architecture, agents, skills, scoring, CV pipeline,
                    LinkedIn alerts, human in the loop, FAQ, publishing kit
-examples/          Fictional SOAR stories, evidence bank, masters, JD mapping
+examples/          Fictional SOAR stories, evidence bank, masters, JD mapping,
+                   and profile/ templates (criteria, email-sources, resume-master)
 data/              Sample tracker with fictional rows
 assets/            Animated diagram (SVG, MP4, GIF), social card, build scripts
 ```
@@ -112,11 +114,12 @@ assets/            Animated diagram (SVG, MP4, GIF), social card, build scripts
 ## Getting started
 
 1. Copy `agents/*.md` to `.claude/agents/` and every folder in `skills/` to `.claude/skills/` in your own **private** repository.
-2. Create `profile/criteria.md` (target roles, geography tiers, vetoes, seniority floor), `profile/resume-master.md` and `profile/email-sources.md` (exact alert sender addresses), following [`examples/`](examples/).
+2. Create `profile/criteria.md`, `profile/resume-master.md` and `profile/email-sources.md` (target roles, geography tiers, vetoes, seniority floor, masters index, exact alert senders), following the fictional templates in [`examples/profile/`](examples/profile/) and [`examples/`](examples/).
 3. Write your SOAR stories and build the evidence bank from them. See [CV pipeline](docs/cv-pipeline.md).
 4. Set up saved searches with email alerts on your boards ([guide](docs/linkedin-alerts.md)).
 5. Connect only the tools you need: email (read-only), optionally calendar and a task board. Each agent lists what it expects in its frontmatter.
-6. Run `/job-hunt`.
+6. Validate the copy before running anything: `python3 scripts/validate.py` (the same check this repository runs in CI).
+7. Run `/job-hunt`.
 
 ## Lessons learned
 
