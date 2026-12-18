@@ -4,7 +4,7 @@ title: "Job Search Agent Swarm"
 type: software
 abstract: "Reference architecture for a multi-agent job search workflow in Claude Code: alert triage, vacancy scoring, SOAR-based tailored CVs and cover letters, application tracking and interview prep, with a human in the loop."
 authors:
-  - name: "<your name>"
+  - name: "alexandrevigodev"
 license: MIT
 keywords:
   - claude-code
@@ -14,4 +14,4 @@ keywords:
   - cv
   - cover-letter
   - human-in-the-loop
-repository-code: "https://github.com/<your-user>/job-search-agent-swarm"
+repository-code: "https://github.com/alexandrevigodev/job-search-agent-swarm"
