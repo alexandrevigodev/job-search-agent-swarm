@@ -1,0 +1,7 @@
+# Keep personal material out of any fork of this project
+profile/
+data/tracker.csv
+data/jobs-inbox.md
+data/tracker-updates.md
+generated/
+.env

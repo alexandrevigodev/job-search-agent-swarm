@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Job Search Agent Swarm: how it operates</title>
+<desc id="d">Animated diagram. Job-alert emails and boards feed discovery agents, a screener scores vacancies, a tracker records them, the orchestrator verifies the files, and the human triages. For chosen vacancies a CV tailor builds a CV and cover letter from a verified SOAR evidence bank; the human reviews, applies, and interview prep follows.</desc>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2a3558"/></marker><marker id="arl" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2dd4bf"/></marker></defs>
+<rect width="1200" height="720" fill="#0b1020"/>
+<text x="40" y="46" fill="#e6ebff" font-size="26" font-weight="800">Job Search Agent Swarm</text>
+<text x="40" y="68" fill="#8b97c4" font-size="14">1 orchestrator + 9 subagents + 7 skills · files as the message bus · human in the loop for every external action</text>
+<rect x="40" y="92" width="1120" height="40" rx="10" fill="#101734" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1.5"/>
+<text x="600" y="117" text-anchor="middle" fill="#60a5fa" font-size="14" font-weight="700">ORCHESTRATOR (main session)  ·  launches every subagent, one level deep  ·  never acts externally without a yes</text>
+<path d="M110.0 132 L110.0 195" stroke="#60a5fa" stroke-opacity="0.35" stroke-dasharray="4 4" stroke-width="1.5"/>
+<path d="M306.0 132 L306.0 195" stroke="#60a5fa" stroke-opacity="0.35" stroke-dasharray="4 4" stroke-width="1.5"/>
+<path d="M502.0 132 L502.0 195" stroke="#60a5fa" stroke-opacity="0.35" stroke-dasharray="4 4" stroke-width="1.5"/>
+<path d="M698.0 132 L698.0 195" stroke="#60a5fa" stroke-opacity="0.35" stroke-dasharray="4 4" stroke-width="1.5"/>
+<path d="M894.0 132 L894.0 195" stroke="#60a5fa" stroke-opacity="0.35" stroke-dasharray="4 4" stroke-width="1.5"/>
+<path d="M1090.0 132 L1090.0 195" stroke="#60a5fa" stroke-opacity="0.35" stroke-dasharray="4 4" stroke-width="1.5"/>
+<g>
+<rect x="40" y="195" width="140" height="70" rx="12" fill="#131a2e" stroke="#2a3558" stroke-width="1.5"/>
+<rect x="40" y="195" width="140" height="70" rx="12" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.0136;0.0295;0.0932;0.1091;1.0000" values="0;0;1.0;1.0;0;0"/></rect>
+<text x="110.0" y="225" text-anchor="middle" fill="#e6ebff" font-size="13" font-weight="700">Alerts &amp; boards</text>
+<text x="110.0" y="245" text-anchor="middle" fill="#8b97c4" font-size="11.5">LinkedIn alerts · Indeed</text>
+</g>
+<g>
+<rect x="236" y="195" width="140" height="70" rx="12" fill="#131a2e" stroke="#2a3558" stroke-width="1.5"/>
+<rect x="236" y="195" width="140" height="70" rx="12" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.1182;0.1341;0.2114;0.2273;1.0000" values="0;0;1.0;1.0;0;0"/></rect>
+<text x="306.0" y="225" text-anchor="middle" fill="#e6ebff" font-size="15" font-weight="700">Discovery</text>
+<text x="306.0" y="245" text-anchor="middle" fill="#8b97c4" font-size="11.5">inbox-scout · job-scout</text>
+</g>
+<g>
+<rect x="432" y="195" width="140" height="70" rx="12" fill="#131a2e" stroke="#2a3558" stroke-width="1.5"/>
+<rect x="432" y="195" width="140" height="70" rx="12" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.2364;0.2523;0.3477;0.3636;1.0000" values="0;0;1.0;1.0;0;0"/></rect>
+<text x="502.0" y="225" text-anchor="middle" fill="#e6ebff" font-size="15" font-weight="700">screener</text>
+<text x="502.0" y="245" text-anchor="middle" fill="#8b97c4" font-size="11.5">hard filters + Score A/B</text>
+</g>
+<g>
+<rect x="628" y="195" width="140" height="70" rx="12" fill="#131a2e" stroke="#2a3558" stroke-width="1.5"/>
+<rect x="628" y="195" width="140" height="70" rx="12" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.3727;0.3886;0.4568;0.4727;1.0000" values="0;0;1.0;1.0;0;0"/></rect>
+<text x="698.0" y="225" text-anchor="middle" fill="#e6ebff" font-size="13" font-weight="700">application-tracker</text>
+<text x="698.0" y="245" text-anchor="middle" fill="#8b97c4" font-size="11.5">sole writer of the CSV</text>
+</g>
+<g>
+<rect x="824" y="195" width="140" height="70" rx="12" fill="#131a2e" stroke="#2a3558" stroke-width="1.5"/>
+<rect x="824" y="195" width="140" height="70" rx="12" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.4818;0.4977;0.5386;0.5545;1.0000" values="0;0;1.0;1.0;0;0"/></rect>
+<text x="894.0" y="225" text-anchor="middle" fill="#e6ebff" font-size="13" font-weight="700">Verify &amp; commit</text>
+<text x="894.0" y="245" text-anchor="middle" fill="#8b97c4" font-size="11.5">CSV integrity checks</text>
+</g>
+<g>
+<rect x="1020" y="195" width="140" height="70" rx="12" fill="#131a2e" stroke="#fbbf24" stroke-width="2"/>
+<rect x="1020" y="195" width="140" height="70" rx="12" fill="#fbbf24" fill-opacity="0.16" stroke="#fbbf24" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.5636;0.5795;0.6386;0.6545;1.0000" values="0;0;1.0;1.0;0;0"/></rect>
+<text x="1090.0" y="225" text-anchor="middle" fill="#e6ebff" font-size="15" font-weight="700">YOU: triage</text>
+<text x="1090.0" y="245" text-anchor="middle" fill="#8b97c4" font-size="11.5">choose what to pursue</text>
+</g>
+<path d="M180 230 L236 230" stroke="#2a3558" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M180 230 L236 230" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#arl)" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.0682;0.0841;0.1250;0.1409;1.0000" values="0;0;1;1;0;0"/></path>
+<circle r="6" fill="#60a5fa" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.0682;0.0727;0.1364;0.1409;1.0000" values="0;0;1;1;0;0"/><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.0682;0.1409;1" path="M180 230 L236 230"/></circle>
+<path d="M376 230 L432 230" stroke="#2a3558" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M376 230 L432 230" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#arl)" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.1864;0.2023;0.2432;0.2591;1.0000" values="0;0;1;1;0;0"/></path>
+<circle r="6" fill="#60a5fa" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.1864;0.1909;0.2545;0.2591;1.0000" values="0;0;1;1;0;0"/><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1864;0.2591;1" path="M376 230 L432 230"/></circle>
+<path d="M572 230 L628 230" stroke="#2a3558" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M572 230 L628 230" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#arl)" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.3227;0.3386;0.3795;0.3955;1.0000" values="0;0;1;1;0;0"/></path>
+<circle r="6" fill="#60a5fa" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.3227;0.3273;0.3909;0.3955;1.0000" values="0;0;1;1;0;0"/><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.3227;0.3955;1" path="M572 230 L628 230"/></circle>
+<path d="M768 230 L824 230" stroke="#2a3558" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M768 230 L824 230" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#arl)" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.4318;0.4477;0.4886;0.5045;1.0000" values="0;0;1;1;0;0"/></path>
+<circle r="6" fill="#60a5fa" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.4318;0.4364;0.5000;0.5045;1.0000" values="0;0;1;1;0;0"/><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.4318;0.5045;1" path="M768 230 L824 230"/></circle>
+<path d="M964 230 L1020 230" stroke="#2a3558" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M964 230 L1020 230" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#arl)" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.5136;0.5295;0.5705;0.5864;1.0000" values="0;0;1;1;0;0"/></path>
+<circle r="6" fill="#60a5fa" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.5136;0.5182;0.5818;0.5864;1.0000" values="0;0;1;1;0;0"/><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.5136;0.5864;1" path="M964 230 L1020 230"/></circle>
+<path d="M1090.0 265 L1090.0 435" stroke="#2a3558" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M1090.0 265 L1090.0 435" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#arl)" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.6500;0.6659;0.6841;0.7000;1.0000" values="0;0;1;1;0;0"/></path>
+<circle r="6" fill="#60a5fa" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.6500;0.6545;0.6955;0.7000;1.0000" values="0;0;1;1;0;0"/><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.6500;0.7000;1" path="M1090.0 265 L1090.0 435"/></circle>
+<text x="1020.0" y="335" fill="#8b97c4" font-size="11" text-anchor="middle">only the vacancy you pick</text>
+<g>
+<rect x="1020" y="435" width="140" height="70" rx="12" fill="#131a2e" stroke="#2a3558" stroke-width="1.5"/>
+<rect x="1020" y="435" width="140" height="70" rx="12" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.7000;0.7159;0.7841;0.8000;1.0000" values="0;0;1.0;1.0;0;0"/></rect>
+<text x="1090.0" y="465" text-anchor="middle" fill="#e6ebff" font-size="15" font-weight="700">cv-tailor</text>
+<text x="1090.0" y="485" text-anchor="middle" fill="#8b97c4" font-size="11.5">CV + cover letter</text>
+</g>
+<g>
+<rect x="824" y="435" width="140" height="70" rx="12" fill="#131a2e" stroke="#fbbf24" stroke-width="2"/>
+<rect x="824" y="435" width="140" height="70" rx="12" fill="#fbbf24" fill-opacity="0.16" stroke="#fbbf24" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.8091;0.8250;0.8659;0.8818;1.0000" values="0;0;1.0;1.0;0;0"/></rect>
+<text x="894.0" y="465" text-anchor="middle" fill="#e6ebff" font-size="15" font-weight="700">YOU: review</text>
+<text x="894.0" y="485" text-anchor="middle" fill="#8b97c4" font-size="11.5">approve, edit or reject</text>
+</g>
+<g>
+<rect x="628" y="435" width="140" height="70" rx="12" fill="#131a2e" stroke="#fbbf24" stroke-width="2"/>
+<rect x="628" y="435" width="140" height="70" rx="12" fill="#fbbf24" fill-opacity="0.16" stroke="#fbbf24" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.8909;0.9068;0.9205;0.9364;1.0000" values="0;0;1.0;1.0;0;0"/></rect>
+<text x="698.0" y="465" text-anchor="middle" fill="#e6ebff" font-size="15" font-weight="700">YOU: apply</text>
+<text x="698.0" y="485" text-anchor="middle" fill="#8b97c4" font-size="11.5">outside the system</text>
+</g>
+<g>
+<rect x="432" y="435" width="140" height="70" rx="12" fill="#131a2e" stroke="#2a3558" stroke-width="1.5"/>
+<rect x="432" y="435" width="140" height="70" rx="12" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-width="3" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.9409;0.9568;0.9659;0.9818;1.0000" values="0;0;1.0;1.0;0;0"/></rect>
+<text x="502.0" y="465" text-anchor="middle" fill="#e6ebff" font-size="13" font-weight="700">application-tracker</text>
+<text x="502.0" y="485" text-anchor="middle" fill="#8b97c4" font-size="11.5">status: applied</text>
+</g>
+<g opacity="0.45">
+<rect x="236" y="435" width="140" height="70" rx="12" fill="#131a2e" stroke="#2a3558" stroke-width="1.5"/>
+<text x="306.0" y="465" text-anchor="middle" fill="#e6ebff" font-size="15" font-weight="700">interview-prep</text>
+<text x="306.0" y="485" text-anchor="middle" fill="#8b97c4" font-size="11.5">when status = interview</text>
+</g>
+<g opacity="0.45">
+<rect x="40" y="435" width="140" height="70" rx="12" fill="#131a2e" stroke="#2a3558" stroke-width="1.5"/>
+<text x="110.0" y="465" text-anchor="middle" fill="#e6ebff" font-size="15" font-weight="700">headhunter-scout</text>
+<text x="110.0" y="485" text-anchor="middle" fill="#8b97c4" font-size="11.5">recruiter outreach</text>
+</g>
+<path d="M1020 470 L964 470" stroke="#2a3558" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M1020 470 L964 470" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#arl)" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.7591;0.7750;0.8159;0.8318;1.0000" values="0;0;1;1;0;0"/></path>
+<circle r="6" fill="#60a5fa" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.7591;0.7636;0.8273;0.8318;1.0000" values="0;0;1;1;0;0"/><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.7591;0.8318;1" path="M1020 470 L964 470"/></circle>
+<path d="M824 470 L768 470" stroke="#2a3558" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M824 470 L768 470" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#arl)" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.8409;0.8568;0.8977;0.9136;1.0000" values="0;0;1;1;0;0"/></path>
+<circle r="6" fill="#60a5fa" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.8409;0.8455;0.9091;0.9136;1.0000" values="0;0;1;1;0;0"/><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.8409;0.9136;1" path="M824 470 L768 470"/></circle>
+<path d="M628 470 L572 470" stroke="#2a3558" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M628 470 L572 470" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#arl)" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.8955;0.9114;0.9477;0.9636;1.0000" values="0;0;1;1;0;0"/></path>
+<circle r="6" fill="#60a5fa" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.8955;0.9000;0.9591;0.9636;1.0000" values="0;0;1;1;0;0"/><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.8955;0.9636;1" path="M628 470 L572 470"/></circle>
+<path d="M432 470 L376 470" stroke="#2a3558" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ar)"/>
+<path d="M236 470 L180 470" stroke="#2a3558" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ar)"/>
+<rect x="1020" y="575" width="140" height="56" rx="12" fill="#131a2e" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1090.0" y="599" text-anchor="middle" fill="#e6ebff" font-size="13" font-weight="700">SOAR evidence bank</text>
+<text x="1090.0" y="618" text-anchor="middle" fill="#8b97c4" font-size="11">verified stories only</text>
+<path d="M1090.0 575 L1090.0 505" stroke="#2a3558" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M1090.0 575 L1090.0 505" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#arl)" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.6773;0.6932;0.7068;0.7227;1.0000" values="0;0;1;1;0;0"/></path>
+<circle r="6" fill="#60a5fa" opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.6773;0.6818;0.7182;0.7227;1.0000" values="0;0;1;1;0;0"/><animateMotion dur="22.0s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.6773;0.7227;1" path="M1090.0 575 L1090.0 505"/></circle>
+<text x="1152.0" y="540" fill="#8b97c4" font-size="11" text-anchor="middle">never invents</text>
+<text x="600" y="690" text-anchor="middle" fill="#e6ebff" font-size="17" font-weight="600" opacity="0">1 · Job-alert emails are the entry point: no LinkedIn scraping, no account risk<animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.0136;0.0250;0.1068;0.1182;1.0000" values="0;0;1;1;0;0"/></text>
+<text x="600" y="690" text-anchor="middle" fill="#e6ebff" font-size="17" font-weight="600" opacity="0">2 · Discovery agents extract every vacancy from each alert and search boards<animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.1182;0.1295;0.2250;0.2364;1.0000" values="0;0;1;1;0;0"/></text>
+<text x="600" y="690" text-anchor="middle" fill="#e6ebff" font-size="17" font-weight="600" opacity="0">3 · The screener applies hard filters, scores desirability and fit, classifies<animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.2364;0.2477;0.3614;0.3727;1.0000" values="0;0;1;1;0;0"/></text>
+<text x="600" y="690" text-anchor="middle" fill="#e6ebff" font-size="17" font-weight="600" opacity="0">4 · One agent records every vacancy: a permanent, deduplicated history<animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.3727;0.3841;0.4705;0.4818;1.0000" values="0;0;1;1;0;0"/></text>
+<text x="600" y="690" text-anchor="middle" fill="#e6ebff" font-size="17" font-weight="600" opacity="0">5 · The orchestrator validates the files before showing you anything<animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.4818;0.4932;0.5523;0.5636;1.0000" values="0;0;1;1;0;0"/></text>
+<text x="600" y="690" text-anchor="middle" fill="#e6ebff" font-size="17" font-weight="600" opacity="0">6 · Human gate: you pick what to pursue. Nothing is generated or sent without it<animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.5636;0.5750;0.6886;0.7000;1.0000" values="0;0;1;1;0;0"/></text>
+<text x="600" y="690" text-anchor="middle" fill="#e6ebff" font-size="17" font-weight="600" opacity="0">7 · The CV tailor adapts a master CV using only verified SOAR evidence<animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.7000;0.7114;0.7977;0.8091;1.0000" values="0;0;1;1;0;0"/></text>
+<text x="600" y="690" text-anchor="middle" fill="#e6ebff" font-size="17" font-weight="600" opacity="0">8 · Human gate: you review the CV and letter, diff and gaps included<animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.8091;0.8205;0.8795;0.8909;1.0000" values="0;0;1;1;0;0"/></text>
+<text x="600" y="690" text-anchor="middle" fill="#e6ebff" font-size="17" font-weight="600" opacity="0">9 · You apply yourself; the tracker records it. Interview prep follows<animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" keyTimes="0.0000;0.8909;0.9023;0.9705;0.9818;1.0000" values="0;0;1;1;0;0"/></text>
+</svg>

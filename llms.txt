@@ -1,0 +1,28 @@
+# Job Search Agent Swarm
+
+> Open-source reference architecture for running a job search with a team of AI agents in Claude Code: one orchestrator, nine subagents and seven skills. It triages job-alert emails (without scraping LinkedIn), scores vacancies, builds tailored CVs and cover letters from a verified SOAR evidence bank, tracks applications and prepares interviews. A human approves every external action. All example data is fictional.
+
+Key ideas: orchestrator-worker pattern with one level of delegation; one writer per artefact; files as the message bus; evidence-first CV generation (gaps reported, never invented); hard filters plus two scores (desirability and fit); human-in-the-loop gates; skills as the single source of truth for shared rules.
+
+## Start here
+- [README](README.md): overview, animated diagram, getting started
+- [Architecture](docs/architecture.md): components, data contracts, status machine, delegation constraint
+- [Agents](docs/agents.md): the nine subagents, tools and contracts
+- [Skills](docs/skills.md): the seven skills and how agents are forced to use them
+
+## Deep dives
+- [CV pipeline](docs/cv-pipeline.md): SOAR stories to evidence bank to masters to per-vacancy tailoring
+- [JD mapping example](examples/cv-pipeline/04-jd-mapping.md): requirement x evidence matrix, change map, tailoring score
+- [Scoring model](docs/scoring.md): hard filters, desirability and fit scores, bands, gates
+- [LinkedIn alerts instead of scraping](docs/linkedin-alerts.md)
+- [Human in the loop](docs/human-in-the-loop.md): the six confirmation gates
+- [FAQ](docs/faq.md)
+
+## Files
+- [agents/](agents/): subagent definitions for `.claude/agents/`
+- [skills/](skills/): skills for `.claude/skills/`
+- [assets/swarm-flow.svg](assets/swarm-flow.svg): animated diagram; [mp4](assets/swarm-flow.mp4) for sharing
+
+## Optional
+- [Publishing kit](docs/publishing.md)
+- [License: MIT](LICENSE)
